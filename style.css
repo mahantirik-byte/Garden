@@ -345,3 +345,25 @@ body {
   top: auto;
   bottom: calc(var(--stem-height) - 10px);
 }
+
+.realistic-tulips {
+  display: block;
+  width: 100%;
+  max-width: 430px;
+  height: 100%;
+  object-fit: contain;
+  object-position: center bottom;
+  animation: flowerReveal 2s ease-out both;
+  filter: drop-shadow(0 0 18px #9d7bff33);
+}
+
+@keyframes flowerReveal {
+  from {
+    opacity: 0;
+    transform: scale(.94);
+  }
+  to {
+    opacity: 1;
+    transform: scale(1);
+  }
+}
