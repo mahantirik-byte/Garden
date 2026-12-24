@@ -340,3 +340,8 @@ body {
 @keyframes openCenter {
   to { transform: translateX(-50%) scaleY(1.05); }
 }
+
+.flower-head {
+  top: auto;
+  bottom: calc(var(--stem-height) - 10px);
+}
