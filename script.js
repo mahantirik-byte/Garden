@@ -76,11 +76,13 @@ function createTulip(color, height, delay) {
 
 // Grow all three flowers
 function growGarden() {
-  flowerScene.innerHTML = "";
-
-  flowerScene.appendChild(createTulip("pink", 185, 0));
-  flowerScene.appendChild(createTulip("white", 235, 0.8));
-  flowerScene.appendChild(createTulip("purple", 195, 1.5));
+  flowerScene.innerHTML = `
+    <img
+      src="assets/file_00000000af5c82119e08946810bcb11f.gif"
+      alt="Pink, white and purple tulips blooming"
+      class="realistic-tulips"
+    >
+  `;
 }
 
 // Open night garden
